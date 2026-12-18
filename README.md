@@ -28,7 +28,7 @@ This causes a few everyday annoyances:
 
 - You can't tell where a link goes by hovering over it.
 - Copying a link, or forwarding the message, passes on the long address and your email address with it.
-- Some links break, for example ones that depend on the part after `#`, or sites that reject the redirect.
+- The long addresses are hard to read and clutter plain-text messages and replies.
 
 ## What SafeLink Cleaner does
 
